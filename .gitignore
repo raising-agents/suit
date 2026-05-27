@@ -1,0 +1,11 @@
+vault/_log.jsonl
+vault/_log.md
+charts/
+mcp/__pycache__/
+scripts/__pycache__/
+eval/__pycache__/
+*.pyc
+*.pyo
+.embeddings_cache.pkl
+transcript/
+.env
